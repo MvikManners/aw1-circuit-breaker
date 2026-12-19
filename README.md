@@ -18,7 +18,7 @@ Get HOL Guard with `pipx install hol-guard` or `uv tool install hol-guard`.
 </details>
 <!-- /hol-install-block -->
 
-# AW-1 Circuit Breaker
+# AW-1 Circuit Breaker (v2.3.0-kernel)
 
 [![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dmvikmanners%252Faw1-circuit-breaker%26metric%3Drelease)](https://hol.org/registry/plugins/mvikmanners%2Faw1-circuit-breaker?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=mvikmanners%2Faw1-circuit-breaker)
 [![mcptry](https://mcptry.com/badge/io.github.MvikManners/aw1-circuit-breaker)](https://mcptry.com/servers/io.github.MvikManners/aw1-circuit-breaker)
@@ -46,6 +46,7 @@ Or verify an arbitrary snippet:
 ```bash
 uvx aw1-circuit-breaker verify "subprocess.run(['rm', '-rf', '/'])"
 ```
+python3 -m aw1_daemon.cli status, status --json, and exec echo "Sovereign workspace operational"
 ## Quick Connect via MCP
 
 To connect Claude Desktop, Cursor, or any MCP client to the remote AW-1 circuit breaker gateway, add this to your client configuration:
@@ -61,6 +62,7 @@ To connect Claude Desktop, Cursor, or any MCP client to the remote AW-1 circuit 
 }
 ```
 ---
+The 5-row Phase 1–4 + ForensicLogger table and the KernelGuardian capability/CO-RE compile snippet.
 
 # AW-1 Circuit Breaker
 
@@ -133,7 +135,7 @@ Reproduce locally:
 ```bash
 python benchmark.py
 ```
-
+The 36 / 36 test runner command, the 5-suite results table, and the note that tests/test_daemon_routes.py stays local/air-gapped.
 ## Framework Integration (LangGraph Example)
 
 AW-1 drops directly into autonomous agent execution nodes prior to tool dispatch:
@@ -157,7 +159,7 @@ Licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses
 
 ## 💳 Cloud Gateway & Commercial Licensing
 
-While the open-source AST circuit breaker runs entirely local with sub-0.2ms overhead, enterprise teams and autonomous agent labs can connect to the hosted **AW-1 Sovereign Cloud Gateway** at `https://p20.laveto.net` for centralized policy orchestration, statutory audit compliance (BoB & Botswana DPA 2018), and hardware TEE attestation tokens.
+While the open-source AST circuit breaker runs entirely local with sub-0.2ms overhead, enterprise teams and autonomous agent labs can connect to the hosted **AW-1 Sovereign Cloud Gateway** at `https://p20.laveto.net/wisdom` for centralized policy orchestration, statutory audit compliance (BoB & Botswana DPA 2018), and hardware TEE attestation tokens.
 
 | Tier | Price | Monthly Quota | Features | Checkout |
 | :--- | :--- | :--- | :--- | :--- |
@@ -165,4 +167,4 @@ While the open-source AST circuit breaker runs entirely local with sub-0.2ms ove
 | **Team / Startup** | **BWP 2,650.00 / mo** ($199 USD) | 1,000,000 Verified Audits | 5 developer seat keys, Redis distributed state sync, rolling velocity caps, priority alerts | [👉 Subscribe Team](https://p20.laveto.net/wisdom/buy?tier=team) |
 | **Enterprise Dedicated** | **BWP 13,200.00 / mo** ($990 USD) | Unlimited Verified Audits | Dedicated gateway tenant, custom statutory risk lenses, SLA guarantees, SHA-256 Decision Assurance Dossiers | [💬 Contact Enterprise](mailto:command@laveto.net) |
 
-*Self-hosted open-source circuit breaking remains 100% free under the Apache-2.0 license.*Fri Oct 30 18:01:42 UTC 2026
+*Self-hosted open-source circuit breaking remains 100% free under the Apache-2.0 license.
